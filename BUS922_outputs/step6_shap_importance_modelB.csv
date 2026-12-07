@@ -1,0 +1,25 @@
+,mean_abs_shap
+educ_cat_tertiary,0.04702179275760848
+regionwb_East Asia & Pacific (excluding high income),0.04636794280208965
+urban,0.02668247628236075
+regionwb_Middle East & North Africa (excluding high income),0.020452516563494637
+employed,0.01921699083655124
+regionwb_Sub-Saharan Africa (excluding high income),0.017246940623639833
+regionwb_High income,0.015253733369008782
+educ_cat_secondary,0.014944373386734152
+educ_cat_primary,0.013710493977395193
+age,0.013608750073024183
+inc_cat_q5_richest,0.009235342237239605
+regionwb_Europe & Central Asia (excluding high income),0.008276490481072627
+regionwb_South Asia,0.007789605684983228
+mena,0.007611569071328494
+regionwb_Latin America & Caribbean (excluding high income),0.006844623557745187
+internet,0.006667154548008477
+female01,0.004387893276107134
+inc_cat_q4,0.003819093148952924
+inc_cat_q2,0.003331391974113808
+inc_cat_q1_poorest,0.0029733917197003468
+inc_cat_q3,0.002382488856193492
+has_phone,0.0008016453708149283
+inc_cat_missing,4.627389420604103e-05
+educ_cat_missing,2.8867615797411232e-05

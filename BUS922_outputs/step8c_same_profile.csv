@@ -1,0 +1,10 @@
+profile,market,A_shops_online,B_pays_only_cash,C_no_account
+"Rural man, 40, primary, working, phone but no internet, poorest fifth",India,0.025592787191271782,0.6180870747348346,0.08655929565429688
+"Rural man, 40, primary, working, phone but no internet, poorest fifth",MENA (not Gulf),0.02682851068675518,0.6961550164945332,0.692603349685669
+"Rural man, 40, primary, working, phone but no internet, poorest fifth",MENA Gulf,0.050497546792030334,0.4803105203894025,0.602078914642334
+"Urban woman, 25, tertiary, working, internet, richest fifth",India,0.7587640881538391,0.2518384806932413,0.006990422960370779
+"Urban woman, 25, tertiary, working, internet, richest fifth",MENA (not Gulf),0.6794469356536865,0.46446241692855816,0.18527379631996155
+"Urban woman, 25, tertiary, working, internet, richest fifth",MENA Gulf,0.8257802724838257,0.16171373693237714,0.08689624071121216
+"Urban woman, 45, secondary, not working, internet, middle fifth",India,0.23709432780742645,0.5042620119909826,0.061107851564884186
+"Urban woman, 45, secondary, not working, internet, middle fifth",MENA (not Gulf),0.25103405117988586,0.607024364384443,0.6664069294929504
+"Urban woman, 45, secondary, not working, internet, middle fifth",MENA Gulf,0.42295199632644653,0.2521211720348298,0.2741633653640747

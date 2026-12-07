@@ -1,0 +1,28 @@
+target,group,odds_ratio,CI,reading
+A. Shops online,Women (vs men),0.78,0.58-1.03,no clear link
+A. Shops online,"Age, per 10 years",0.74,0.66-0.84,less likely
+A. Shops online,Primary education (vs secondary),0.37,0.27-0.50,less likely
+A. Shops online,Tertiary education (vs secondary),1.73,1.23-2.42,more likely
+A. Shops online,Poorest fifth (vs middle),0.84,0.49-1.45,no clear link
+A. Shops online,Richest fifth (vs middle),2.07,1.42-3.03,more likely
+A. Shops online,In the workforce,1.29,0.95-1.73,no clear link
+A. Shops online,Urban (vs rural),1.12,0.85-1.46,no clear link
+A. Shops online,Uses the internet,6.44,4.02-10.31,more likely
+B. Pays only cash,Women (vs men),1.44,0.91-2.29,no clear link
+B. Pays only cash,"Age, per 10 years",0.92,0.76-1.12,no clear link
+B. Pays only cash,Primary education (vs secondary),1.15,0.66-2.00,no clear link
+B. Pays only cash,Tertiary education (vs secondary),0.45,0.28-0.72,less likely
+B. Pays only cash,Poorest fifth (vs middle),1.22,0.47-3.16,no clear link
+B. Pays only cash,Richest fifth (vs middle),0.5,0.27-0.95,less likely
+B. Pays only cash,In the workforce,0.83,0.50-1.37,no clear link
+B. Pays only cash,Urban (vs rural),0.73,0.48-1.12,no clear link
+B. Pays only cash,Uses the internet,0.82,0.29-2.33,no clear link
+C. No account,Women (vs men),0.51,0.33-0.79,less likely
+C. No account,"Age, per 10 years",0.58,0.47-0.71,less likely
+C. No account,Primary education (vs secondary),2.64,1.64-4.27,more likely
+C. No account,Tertiary education (vs secondary),0.82,0.38-1.78,no clear link
+C. No account,Poorest fifth (vs middle),1.31,0.70-2.42,no clear link
+C. No account,Richest fifth (vs middle),0.73,0.38-1.42,no clear link
+C. No account,In the workforce,0.6,0.38-0.93,less likely
+C. No account,Urban (vs rural),1.82,1.17-2.85,more likely
+C. No account,Uses the internet,0.53,0.31-0.90,less likely

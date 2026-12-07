@@ -1,0 +1,17 @@
+theme,indicator,India,MENA,India_minus_MENA_pts,clear_difference,India_n,MENA_n
+Habit,Why cash (could switch): Used to paying cash,0.786,0.715,7.1,True,2088,2183
+Facilitating conditions,Why cash (could switch): Shop only accepts cash,0.09,0.204,-11.4,True,2088,2183
+Trust,Why cash (could switch): Does not trust card or phone payments,0.044,0.036,0.8,False,2088,2183
+Price value,Why cash (could switch): Card or phone payment costs more,0.022,0.013,0.8,False,2088,2183
+Facilitating conditions,Why no account: Not enough money,0.601,0.724,-12.3,True,299,4267
+Social influence,Why no account: A family member has one,0.696,0.308,38.8,True,296,4231
+Price value,Why no account: Fees too high,0.535,0.322,21.3,True,297,3935
+Trust,Why no account: Does not trust financial institutions,0.329,0.299,3.1,False,299,4127
+Perceived usefulness,Why no smartphone: No need for one,0.441,0.542,-10.0,True,693,1225
+Trust,Why no smartphone: Worried about safety,0.386,0.134,25.2,True,690,1202
+Social influence,Why no smartphone: Family disapproves,0.159,0.087,7.2,True,691,1224
+Social influence,Phone use: Someone sets rules on their phone use,0.187,0.171,1.6,False,2145,6496
+Trust,Phone use: Got a scam call or text asking for money,0.094,0.103,-0.9,False,2145,6494
+Skill,Phone use: Can change phone PIN without help,0.703,0.87,-16.7,True,1321,4475
+Financial worry,Financial worry: Most worried about medical costs,0.175,0.306,-13.1,True,2975,11453
+Financial worry,Financial worry: Most worried about monthly expenses,0.34,0.337,0.3,False,2975,11453

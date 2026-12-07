@@ -1,0 +1,9 @@
+who,share_of_group,outcome_rate,n
+aged over 25 and no tertiary education and rural,0.1268736863823475,0.6192168576791067,273
+aged over 29 and tertiary education and rural,0.06007582694498852,0.4845557229546988,204
+aged over 32 and no tertiary education and urban,0.19134655620184224,0.4579361913228432,376
+aged 25 or under and no tertiary education and rural,0.09322237330217949,0.425659292811307,148
+aged 26 or under and tertiary education and urban,0.05515116521217878,0.39729872014082934,135
+aged 32 or under and no tertiary education and urban,0.22701716489773854,0.3903054254203641,418
+aged over 26 and tertiary education and urban,0.19926083670696498,0.3016852789860347,551
+aged 29 or under and tertiary education and rural,0.047052390351760016,0.2980744413877068,111

@@ -1,0 +1,25 @@
+,mean_abs_shap
+regionwb_High income,0.6172604
+educ_cat_primary,0.3349664
+employed,0.3216768
+internet,0.31476015
+mena,0.26852626
+age,0.25972086
+educ_cat_tertiary,0.24007444
+regionwb_Latin America & Caribbean (excluding high income),0.15578894
+inc_cat_q1_poorest,0.10325589
+urban,0.08327944
+female01,0.07132511
+inc_cat_q5_richest,0.07118808
+regionwb_Sub-Saharan Africa (excluding high income),0.05547753
+regionwb_Middle East & North Africa (excluding high income),0.049639337
+inc_cat_q2,0.047648016
+regionwb_South Asia,0.03905353
+has_phone,0.03783291
+regionwb_Europe & Central Asia (excluding high income),0.03606973
+regionwb_East Asia & Pacific (excluding high income),0.02001314
+inc_cat_q4,0.0135001745
+inc_cat_q3,0.0076963254
+educ_cat_secondary,0.00505956
+inc_cat_missing,0.0048314305
+educ_cat_missing,0.0029241298

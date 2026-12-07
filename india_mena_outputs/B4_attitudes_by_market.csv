@@ -1,0 +1,17 @@
+question_block,theme,answer,India,India_n,MENA,MENA_n
+Why cash (could switch),Habit,Used to paying cash,0.7862338647542311,2088,0.7148406495716264,2183
+Why cash (could switch),Facilitating conditions,Shop only accepts cash,0.08983416047409057,2088,0.204298438567943,2183
+Why cash (could switch),Trust,Does not trust card or phone payments,0.043874150665314735,2088,0.03552934924105371,2183
+Why cash (could switch),Price value,Card or phone payment costs more,0.021590960530019153,2088,0.013430602476838647,2183
+Why no account,Facilitating conditions,Not enough money,0.6012063049773652,299,0.724393334899309,4267
+Why no account,Social influence,A family member has one,0.6957866325283057,296,0.3079374302231362,4231
+Why no account,Price value,Fees too high,0.5347668240399899,297,0.32221251013322705,3935
+Why no account,Trust,Does not trust financial institutions,0.3294024127619031,299,0.29862286212856387,4127
+Why no smartphone,Perceived usefulness,No need for one,0.4413229800125699,693,0.5416750632192541,1225
+Why no smartphone,Trust,Worried about safety,0.38623362597843636,690,0.13388587913966546,1202
+Why no smartphone,Social influence,Family disapproves,0.1587927892767289,691,0.08717957644428868,1224
+Phone use,Social influence,Someone sets rules on their phone use,0.18711087852954747,2145,0.17117800454901844,6496
+Phone use,Trust,Got a scam call or text asking for money,0.09353669800919301,2145,0.10271926239297216,6494
+Phone use,Skill,Can change phone PIN without help,0.7031863144141726,1321,0.8700488117187202,4475
+Financial worry,Financial worry,Most worried about medical costs,0.17502714986988657,2975,0.30606706103149983,11453
+Financial worry,Financial worry,Most worried about monthly expenses,0.3404019498597114,2975,0.3371731274213626,11453

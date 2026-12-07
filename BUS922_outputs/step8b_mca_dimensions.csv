@@ -1,0 +1,21 @@
+,Dim1,Dim2
+age_group = 15-24,-0.05,-1.005
+age_group = 25-34,-0.447,0.33
+age_group = 35-54,-0.09,0.576
+age_group = 55+,0.72,-0.01
+gender = Female,0.232,-0.293
+gender = Male,-0.243,0.307
+education = Primary or less,0.801,0.366
+education = Secondary,-0.455,-0.539
+education = Tertiary,-1.28,0.871
+income = Middle 40%,-0.129,-0.083
+income = Poorest 40%,0.554,-0.026
+income = Richest 20%,-0.827,0.216
+work = In workforce,-0.28,0.534
+work = Out of workforce,0.398,-0.761
+area = Rural,0.347,0.173
+area = Urban,-0.549,-0.273
+connectivity = Internet user,-0.533,-0.169
+connectivity = Not connected,1.259,-0.15
+"connectivity = Phone, no internet",0.839,0.576
+(share of adjusted inertia),0.854,0.113

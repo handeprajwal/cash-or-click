@@ -1,0 +1,76 @@
+{
+  "features": [
+    "age",
+    "female01",
+    "employed",
+    "urban",
+    "has_phone",
+    "internet",
+    "mena",
+    "educ_cat",
+    "inc_cat",
+    "regionwb"
+  ],
+  "num": [
+    "age"
+  ],
+  "bin": [
+    "female01",
+    "employed",
+    "urban",
+    "has_phone",
+    "internet",
+    "mena"
+  ],
+  "cat": [
+    "educ_cat",
+    "inc_cat",
+    "regionwb"
+  ],
+  "mena": [
+    "DZA",
+    "BHR",
+    "EGY",
+    "IRN",
+    "IRQ",
+    "ISR",
+    "JOR",
+    "KWT",
+    "LBN",
+    "LBY",
+    "MAR",
+    "OMN",
+    "SAU",
+    "TUN",
+    "PSE"
+  ],
+  "regions": [
+    "East Asia & Pacific (excluding high income)",
+    "Europe & Central Asia (excluding high income)",
+    "High income",
+    "Latin America & Caribbean (excluding high income)",
+    "Middle East & North Africa (excluding high income)",
+    "South Asia",
+    "Sub-Saharan Africa (excluding high income)"
+  ],
+  "models": {
+    "A": {
+      "label": "Shops online (fin26b)",
+      "algorithm": "XGBoost",
+      "pos_weight": 2.288445199660153,
+      "average_rate": 0.30549418388475863
+    },
+    "B": {
+      "label": "Pays only in cash on delivery (fin27)",
+      "algorithm": "Random forest",
+      "pos_weight": 2.2164968652037618,
+      "average_rate": 0.310800473878441
+    },
+    "C": {
+      "label": "No account among connected adults",
+      "algorithm": "XGBoost",
+      "pos_weight": 3.4303068252974325,
+      "average_rate": 0.24657338328070275
+    }
+  }
+}

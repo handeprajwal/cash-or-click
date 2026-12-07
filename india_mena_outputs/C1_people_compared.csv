@@ -1,0 +1,14 @@
+theme,indicator,India,MENA,India_minus_MENA_pts,clear_difference,India_n,MENA_n
+People,Primary education or less,0.679,0.325,35.4,True,3000,12008
+People,Tertiary education,0.056,0.15,-9.4,True,3000,12008
+People,In the workforce,0.598,0.449,14.8,True,3000,12064
+People,Lives in an urban area,0.314,0.564,-25.0,True,3000,12028
+Connectivity,Has a mobile phone,0.665,0.934,-26.9,True,3000,12064
+Connectivity,Smartphone (of phone owners),0.631,0.795,-16.3,True,2144,9433
+Connectivity,Uses the internet,0.457,0.812,-35.4,True,3000,12064
+Payments,Has an account,0.89,0.477,41.3,True,3000,12064
+Payments,Made any digital payment,0.485,0.38,10.5,True,3000,12064
+Payments,Shops online (of adults asked),0.184,0.361,-17.8,True,2687,6057
+Payments,Online shoppers paying only cash,0.463,0.42,4.3,False,565,2216
+Payments,Phone or internet but no account,0.055,0.497,-44.2,True,3000,12064
+Resilience,Could not raise emergency money,0.044,0.089,-4.5,True,2990,11735

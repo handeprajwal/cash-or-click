@@ -1,0 +1,8 @@
+who,share_of_group,outcome_rate,n
+not in work and woman and no tertiary education,0.31194217667804824,0.7220087897821404,3457
+aged 28 or under and not in work and man,0.09583435614811865,0.6578332199483642,901
+in work and primary education or less,0.11897720093586757,0.5626901016370607,1047
+not in work and woman and tertiary education,0.037999772355994214,0.4645148584010715,635
+aged over 28 and not in work and man,0.09664401331290629,0.3777679146998239,1097
+in work and above primary education and no tertiary education,0.239484864814433,0.3662379897805997,2905
+in work and above primary education and tertiary education,0.09911761575463204,0.17845861055771248,1660
